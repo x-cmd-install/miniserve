@@ -1,17 +1,16 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-miniserve
-  binnames:
-    - miniserve
-  visiblename: rust-miniserve
-  version: 0.35.0
-  origversion: 0.35.0-6
-  status: newest
+- repo: alpine_3_17
+  subrepo: community
+  srcname: miniserve
+  binname: miniserve-doc
+  visiblename: miniserve-doc
+  version: 0.21.0
+  origversion: 0.21.0-r0
+  status: outdated
+  summary: Quickly serve files via HTTP (documentation)
   maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - git@rxv.cc
-  categories:
-    - net
+    - michal@polanski.me
+  licenses:
+    - MIT
 - repo: alpine_3_17
   subrepo: community
   srcname: miniserve
@@ -36,6 +35,17 @@
   summary: Fish completions for miniserve
   maintainers:
     - michal@polanski.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: miniserve
+  visiblename: miniserve
+  version: 0.27.1
+  origversion: null
+  status: outdated
+  summary: CLI tool to serve files and directories over HTTP
+  maintainers:
+    - figsoda@pm.me
   licenses:
     - MIT
 - repo: alpine_3_17
@@ -64,19 +74,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: miniserve
-  binname: miniserve-doc
-  visiblename: miniserve-doc
-  version: 0.21.0
-  origversion: 0.21.0-r0
-  status: outdated
-  summary: Quickly serve files via HTTP (documentation)
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: miniserve
@@ -127,6 +124,17 @@
   summary: Fish completions for miniserve
   maintainers:
     - michal@polanski.me
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: miniserve
+  binname: miniserve
+  visiblename: miniserve
+  version: 0.35.0
+  origversion: 0.35.0-1
+  status: newest
+  summary: Tool to serve files via HTTP
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -662,6 +670,17 @@
   summary: CLI tool to serve files and dirs over HTTP
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: miniserve
+  binname: miniserve
+  visiblename: miniserve
+  version: 0.35.0
+  origversion: 0.35.0-1
+  status: newest
+  summary: Tool to serve files via HTTP
+  licenses:
+    - MIT
 - repo: chimera
   subrepo: user
   srcname: miniserve
@@ -731,7 +750,7 @@
     - miniserve
   visiblename: rust-miniserve
   version: 0.35.0
-  origversion: 0.35.0-5
+  origversion: 0.35.0-6
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -740,6 +759,20 @@
     - net
 - repo: debian_unstable
   subrepo: sid/main
+  srcname: rust-miniserve
+  binnames:
+    - miniserve
+  visiblename: rust-miniserve
+  version: 0.35.0
+  origversion: 0.35.0-6
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - git@rxv.cc
+  categories:
+    - net
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: rust-miniserve
   binnames:
     - miniserve
@@ -811,28 +844,6 @@
   summary: Tool to serve files via HTTP
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: miniserve
-  binname: miniserve
-  visiblename: miniserve
-  version: 0.35.0
-  origversion: 0.35.0-1
-  status: newest
-  summary: Tool to serve files via HTTP
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: miniserve
-  binname: miniserve
-  visiblename: miniserve
-  version: 0.35.0
-  origversion: 0.35.0-1
-  status: newest
-  summary: Tool to serve files via HTTP
-  licenses:
-    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-miniserve
   binname: mingw-w64-clang-x86_64-miniserve
@@ -863,17 +874,6 @@
   summary: Tool to serve files via HTTP (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: nix_stable_24_05
-  srcname: miniserve
-  visiblename: miniserve
-  version: 0.27.1
-  origversion: null
-  status: outdated
-  summary: CLI tool to serve files and directories over HTTP
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: miniserve
   visiblename: miniserve
