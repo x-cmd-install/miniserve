@@ -47,7 +47,7 @@ x install miniserve
 
 ## 流行度
 
-- **Star**: 8,190 · **Fork**: 427 · **开放 issue**: 345 · **贡献者**: 70
+- **Star**: 8,194 · **Fork**: 427 · **开放 issue**: 345 · **贡献者**: 70
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install miniserve
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 2 | 1 | 1 | 3 |
-| last60d | 2026-10-01 | 0 | 3 | 3 | 2 | 3 | 6 |
-| 90d | 2026-09-01 | 0 | 4 | 3 | 2 | 3 | 8 |
-| last180d | 2026-06-03 | 0 | 5 | 11 | 2 | 6 | 12 |
-| 360d | 2025-12-05 | 3 | 18 | 11 | 8 | 11 | 87 |
-| last720d | 2024-12-10 | 7 | 48 | 14 | 26 | 29 | 281 |
+| 30d | 2026-11-01 | 0 | 3 | 2 | 1 | 1 | 3 |
+| last60d | 2026-10-02 | 0 | 3 | 3 | 2 | 3 | 6 |
+| 90d | 2026-09-02 | 0 | 4 | 3 | 2 | 3 | 8 |
+| last180d | 2026-06-04 | 0 | 5 | 11 | 2 | 6 | 12 |
+| 360d | 2025-12-06 | 3 | 18 | 11 | 8 | 11 | 87 |
+| last720d | 2024-12-11 | 7 | 48 | 14 | 26 | 29 | 281 |
 
 ## Release 资产
 
@@ -83,20 +83,6 @@ x install miniserve
 | [miniserve-0.35.0-x86_64-unknown-linux-gnu](https://github.com/svenstaro/miniserve/releases/download/v0.35.0/miniserve-0.35.0-x86_64-unknown-linux-gnu) | 2.3 MiB | `native/linux/x64/glibc` |
 | [miniserve-0.35.0-x86_64-unknown-linux-musl](https://github.com/svenstaro/miniserve/releases/download/v0.35.0/miniserve-0.35.0-x86_64-unknown-linux-musl) | 2.3 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/miniserve) 上共有 **84** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**42** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.35.0` | ✅ latest |
-| Debian 14 | `0.35.0` | ✅ latest |
-| Arch | `0.35.0` | ✅ latest |
-| Homebrew | `0.35.0` | ✅ latest |
-| Nix unstable | `0.35.0` | ✅ latest |
-| Void | `0.33.0` | ⚠️ outdated |
-| Alpine edge | `0.35.0` | ✅ latest |
-
 ## 改进这些数据
 
 miniserve 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `miniserve` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +92,4 @@ miniserve 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:08:08Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:48:48Z._

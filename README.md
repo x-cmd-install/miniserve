@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,190 · **Forks**: 427 · **Open issues**: 345 · **Contributors**: 70
+- **Stars**: 8,194 · **Forks**: 427 · **Open issues**: 345 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 2 | 1 | 1 | 3 |
-| last60d | 2026-10-01 | 0 | 3 | 3 | 2 | 3 | 6 |
-| 90d | 2026-09-01 | 0 | 4 | 3 | 2 | 3 | 8 |
-| last180d | 2026-06-03 | 0 | 5 | 11 | 2 | 6 | 12 |
-| 360d | 2025-12-05 | 3 | 18 | 11 | 8 | 11 | 87 |
-| last720d | 2024-12-10 | 7 | 48 | 14 | 26 | 29 | 281 |
+| 30d | 2026-11-01 | 0 | 3 | 2 | 1 | 1 | 3 |
+| last60d | 2026-10-02 | 0 | 3 | 3 | 2 | 3 | 6 |
+| 90d | 2026-09-02 | 0 | 4 | 3 | 2 | 3 | 8 |
+| last180d | 2026-06-04 | 0 | 5 | 11 | 2 | 6 | 12 |
+| 360d | 2025-12-06 | 3 | 18 | 11 | 8 | 11 | 87 |
+| last720d | 2024-12-11 | 7 | 48 | 14 | 26 | 29 | 281 |
 
 ## Release assets
 
@@ -83,20 +83,6 @@ Lowest-scoring checks:
 | [miniserve-0.35.0-x86_64-unknown-linux-gnu](https://github.com/svenstaro/miniserve/releases/download/v0.35.0/miniserve-0.35.0-x86_64-unknown-linux-gnu) | 2.3 MiB | `native/linux/x64/glibc` |
 | [miniserve-0.35.0-x86_64-unknown-linux-musl](https://github.com/svenstaro/miniserve/releases/download/v0.35.0/miniserve-0.35.0-x86_64-unknown-linux-musl) | 2.3 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **84** distros on [repology.org](https://repology.org/project/miniserve). **42** are ✅ on the latest upstream release, **42** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.35.0` | ✅ latest |
-| Debian 14 | `0.35.0` | ✅ latest |
-| Arch | `0.35.0` | ✅ latest |
-| Homebrew | `0.35.0` | ✅ latest |
-| Nix unstable | `0.35.0` | ✅ latest |
-| Void | `0.33.0` | ⚠️ outdated |
-| Alpine edge | `0.35.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `miniserve` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +92,4 @@ Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:08:08Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:48:47Z._
