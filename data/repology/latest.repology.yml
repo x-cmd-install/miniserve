@@ -1,3 +1,17 @@
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-miniserve
+  binnames:
+    - miniserve
+  visiblename: rust-miniserve
+  version: 0.35.0
+  origversion: 0.35.0-7
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - git@rxv.cc
+  categories:
+    - net
 - repo: alpine_3_18
   subrepo: community
   srcname: miniserve
@@ -441,6 +455,71 @@
   licenses:
     - MIT
 - repo: alpine_3_24
+  subrepo: community
+  srcname: miniserve
+  binname: miniserve-zsh-completion
+  visiblename: miniserve-zsh-completion
+  version: 0.35.0
+  origversion: 0.35.0-r0
+  status: newest
+  summary: Zsh completions for miniserve
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: miniserve
+  binname: miniserve
+  visiblename: miniserve
+  version: 0.35.0
+  origversion: 0.35.0-r0
+  status: newest
+  summary: Quickly serve files via HTTP
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: miniserve
+  binname: miniserve-bash-completion
+  visiblename: miniserve-bash-completion
+  version: 0.35.0
+  origversion: 0.35.0-r0
+  status: newest
+  summary: Bash completions for miniserve
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: miniserve
+  binname: miniserve-doc
+  visiblename: miniserve-doc
+  version: 0.35.0
+  origversion: 0.35.0-r0
+  status: newest
+  summary: Quickly serve files via HTTP (documentation)
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: miniserve
+  binname: miniserve-fish-completion
+  visiblename: miniserve-fish-completion
+  version: 0.35.0
+  origversion: 0.35.0-r0
+  status: newest
+  summary: Fish completions for miniserve
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: miniserve
   binname: miniserve-zsh-completion
@@ -666,21 +745,7 @@
     - miniserve
   visiblename: rust-miniserve
   version: 0.35.0
-  origversion: 0.35.0-6
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - git@rxv.cc
-  categories:
-    - net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-miniserve
-  binnames:
-    - miniserve
-  visiblename: rust-miniserve
-  version: 0.35.0
-  origversion: 0.35.0-6
+  origversion: 0.35.0-7
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
