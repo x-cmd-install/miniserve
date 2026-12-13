@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,234 · **Forks**: 430 · **Open issues**: 345 · **Contributors**: 72
+- **Stars**: 8,237 · **Forks**: 429 · **Open issues**: 345 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 680 · **Open PRs**: 18 · **Closed issues**: 265 · **Open issues**: 80 · **Commits**: 2579
+- **Releases**: 54 · **Merged PRs**: 680 · **Open PRs**: 19 · **Closed issues**: 265 · **Open issues**: 80 · **Commits**: 2579
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 4 | 1 | 0 | 5 |
-| last60d | 2026-10-13 | 0 | 4 | 5 | 2 | 3 | 8 |
-| 90d | 2026-09-13 | 0 | 5 | 5 | 2 | 3 | 10 |
-| last180d | 2026-06-15 | 0 | 6 | 13 | 2 | 6 | 14 |
-| 360d | 2025-12-17 | 3 | 19 | 13 | 8 | 11 | 89 |
-| last720d | 2024-12-22 | 7 | 49 | 16 | 26 | 29 | 284 |
+| 30d | 2026-11-13 | 0 | 2 | 5 | 0 | 0 | 5 |
+| last60d | 2026-10-14 | 0 | 4 | 6 | 2 | 3 | 8 |
+| 90d | 2026-09-14 | 0 | 5 | 6 | 2 | 3 | 9 |
+| last180d | 2026-06-16 | 0 | 6 | 14 | 2 | 6 | 14 |
+| 360d | 2025-12-18 | 3 | 19 | 14 | 8 | 11 | 89 |
+| last720d | 2024-12-23 | 7 | 49 | 17 | 26 | 29 | 284 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:37:39Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:50:49Z._
