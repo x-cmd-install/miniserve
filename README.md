@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,245 · **Forks**: 433 · **Open issues**: 346 · **Contributors**: 72
+- **Stars**: 8,246 · **Forks**: 433 · **Open issues**: 346 · **Contributors**: 72
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 12 | 0 | 1 | 5 |
-| last60d | 2026-10-18 | 0 | 4 | 13 | 2 | 4 | 8 |
-| 90d | 2026-09-18 | 0 | 5 | 13 | 2 | 4 | 9 |
-| last180d | 2026-06-20 | 0 | 6 | 21 | 2 | 6 | 14 |
-| 360d | 2025-12-22 | 3 | 19 | 21 | 8 | 12 | 89 |
-| last720d | 2024-12-27 | 7 | 49 | 24 | 26 | 30 | 284 |
+| 30d | 2026-11-18 | 0 | 2 | 12 | 0 | 1 | 5 |
+| last60d | 2026-10-19 | 0 | 4 | 13 | 2 | 4 | 8 |
+| 90d | 2026-09-19 | 0 | 5 | 13 | 2 | 4 | 9 |
+| last180d | 2026-06-21 | 0 | 6 | 21 | 2 | 6 | 14 |
+| 360d | 2025-12-23 | 3 | 19 | 21 | 8 | 12 | 89 |
+| last720d | 2024-12-28 | 7 | 49 | 24 | 26 | 30 | 284 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:27:12Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:37:05Z._
