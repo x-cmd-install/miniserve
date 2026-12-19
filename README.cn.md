@@ -24,16 +24,6 @@ x install miniserve
 | Toml | 88 | 9 | 5 | 3 |
 | Makefile | 24 | 0 | 4 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.6 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (2/10) — Found 4/15 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/svenstaro/miniserve>
@@ -47,7 +37,7 @@ x install miniserve
 
 ## 流行度
 
-- **Star**: 8,246 · **Fork**: 433 · **开放 issue**: 346 · **贡献者**: 72
+- **Star**: 8,251 · **Fork**: 433 · **开放 issue**: 346 · **贡献者**: 72
 
 ## 累计统计
 
@@ -57,12 +47,12 @@ x install miniserve
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 12 | 0 | 1 | 5 |
-| last60d | 2026-10-19 | 0 | 4 | 13 | 2 | 4 | 8 |
-| 90d | 2026-09-19 | 0 | 5 | 13 | 2 | 4 | 9 |
-| last180d | 2026-06-21 | 0 | 6 | 21 | 2 | 6 | 14 |
-| 360d | 2025-12-23 | 3 | 19 | 21 | 8 | 12 | 89 |
-| last720d | 2024-12-28 | 7 | 49 | 24 | 26 | 30 | 284 |
+| 30d | 2026-11-19 | 0 | 2 | 12 | 0 | 1 | 5 |
+| last60d | 2026-10-20 | 0 | 4 | 13 | 1 | 4 | 8 |
+| 90d | 2026-09-20 | 0 | 5 | 13 | 2 | 4 | 9 |
+| last180d | 2026-06-22 | 0 | 6 | 21 | 2 | 6 | 14 |
+| 360d | 2025-12-24 | 3 | 19 | 21 | 8 | 12 | 89 |
+| last720d | 2024-12-29 | 7 | 49 | 24 | 26 | 30 | 284 |
 
 ## Release 资产
 
@@ -92,4 +82,4 @@ miniserve 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:37:06Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:27:22Z._
