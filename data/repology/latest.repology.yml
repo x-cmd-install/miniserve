@@ -1,26 +1,12 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-miniserve
-  binnames:
-    - miniserve
-  visiblename: rust-miniserve
-  version: 0.35.0
-  origversion: 0.35.0-7
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - git@rxv.cc
-  categories:
-    - net
-- repo: nix_stable_24_05
+- repo: nix_stable_25_11
   srcname: miniserve
   visiblename: miniserve
-  version: 0.27.1
+  version: 0.33.0
   origversion: null
   status: outdated
   summary: CLI tool to serve files and directories over HTTP
   maintainers:
-    - figsoda@pm.me
+    - defelo@github
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -47,17 +33,6 @@
   summary: Bash completions for miniserve
   maintainers:
     - michal@polanski.me
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: miniserve
-  visiblename: miniserve
-  version: 0.28.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to serve files and directories over HTTP
-  maintainers:
-    - figsoda@pm.me
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -774,6 +749,20 @@
     - git@rxv.cc
   categories:
     - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-miniserve
+  binnames:
+    - miniserve
+  visiblename: rust-miniserve
+  version: 0.35.0
+  origversion: 0.35.0-7
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - git@rxv.cc
+  categories:
+    - net
 - repo: freebsd
   srcname: www/miniserve
   binname: miniserve
@@ -885,7 +874,18 @@
   summary: Tool to serve files via HTTP (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: nix_stable_25_05
+- repo: nix_stable_24_05
+  srcname: miniserve
+  visiblename: miniserve
+  version: 0.27.1
+  origversion: null
+  status: outdated
+  summary: CLI tool to serve files and directories over HTTP
+  maintainers:
+    - figsoda@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
   srcname: miniserve
   visiblename: miniserve
   version: 0.28.0
@@ -896,15 +896,15 @@
     - figsoda@pm.me
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_25_05
   srcname: miniserve
   visiblename: miniserve
-  version: 0.33.0
+  version: 0.28.0
   origversion: null
   status: outdated
   summary: CLI tool to serve files and directories over HTTP
   maintainers:
-    - defelo@github
+    - figsoda@pm.me
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -1011,20 +1011,6 @@
     - universe/net
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: rust-miniserve
-  binnames:
-    - miniserve
-  visiblename: rust-miniserve
-  version: 0.35.0
-  origversion: 0.35.0-6
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - git@rxv.cc
-  categories:
-    - universe/net
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: rust-miniserve
   binnames:
     - miniserve
