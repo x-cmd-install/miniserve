@@ -24,6 +24,16 @@ Total: **8,251** lines of code across **44** files in the top 5 languages.
 | Toml | 88 | 9 | 5 | 3 |
 | Makefile | 24 | 0 | 4 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 4/15 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/svenstaro/miniserve>
@@ -37,7 +47,7 @@ Total: **8,251** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,253 · **Forks**: 433 · **Open issues**: 346 · **Contributors**: 72
+- **Stars**: 8,260 · **Forks**: 434 · **Open issues**: 346 · **Contributors**: 72
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **8,251** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 2 | 12 | 0 | 1 | 2 |
-| last60d | 2026-10-21 | 0 | 4 | 13 | 1 | 4 | 8 |
-| 90d | 2026-09-21 | 0 | 5 | 13 | 2 | 4 | 9 |
-| last180d | 2026-06-23 | 0 | 6 | 21 | 2 | 6 | 14 |
-| 360d | 2025-12-25 | 3 | 19 | 21 | 8 | 12 | 88 |
-| last720d | 2024-12-30 | 7 | 49 | 24 | 26 | 30 | 284 |
+| 30d | 2026-11-21 | 0 | 2 | 12 | 0 | 1 | 2 |
+| last60d | 2026-10-22 | 0 | 4 | 13 | 1 | 3 | 8 |
+| 90d | 2026-09-22 | 0 | 5 | 13 | 2 | 4 | 9 |
+| last180d | 2026-06-24 | 0 | 6 | 21 | 2 | 6 | 14 |
+| 360d | 2025-12-26 | 3 | 18 | 21 | 8 | 12 | 88 |
+| last720d | 2024-12-31 | 7 | 49 | 24 | 26 | 30 | 284 |
 
 ## Release assets
 
@@ -73,20 +83,6 @@ Total: **8,251** lines of code across **44** files in the top 5 languages.
 | [miniserve-0.35.0-x86_64-unknown-linux-gnu](https://github.com/svenstaro/miniserve/releases/download/v0.35.0/miniserve-0.35.0-x86_64-unknown-linux-gnu) | 2.3 MiB | `native/linux/x64/glibc` |
 | [miniserve-0.35.0-x86_64-unknown-linux-musl](https://github.com/svenstaro/miniserve/releases/download/v0.35.0/miniserve-0.35.0-x86_64-unknown-linux-musl) | 2.3 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **84** distros on [repology.org](https://repology.org/project/miniserve). **47** are ✅ on the latest upstream release, **37** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.35.0` | ✅ latest |
-| Debian 14 | `0.35.0` | ✅ latest |
-| Arch | `0.35.0` | ✅ latest |
-| Homebrew | `0.35.0` | ✅ latest |
-| Nix unstable | `0.35.0` | ✅ latest |
-| Void | `0.33.0` | ⚠️ outdated |
-| Alpine edge | `0.35.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `miniserve` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +92,4 @@ Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:17:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:54:05Z._
