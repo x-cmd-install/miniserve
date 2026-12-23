@@ -14,25 +14,15 @@ x install miniserve
 
 ## Code insight
 
-Total: **8,251** lines of code across **44** files in the top 5 languages.
+Total: **8,259** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,946 | 234 | 932 | 33 |
+| Rust | 6,954 | 236 | 932 | 33 |
 | Sass | 1,068 | 26 | 167 | 6 |
 | Svg | 122 | 0 | 0 | 1 |
 | Toml | 88 | 9 | 5 | 3 |
 | Makefile | 24 | 0 | 4 | 1 |
-
-## OpenSSF Scorecard
-
-Overall score: **3.6 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (2/10) — Found 4/15 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -42,27 +32,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.35.0` (2026-04-08)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-23
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 8,264 · **Forks**: 435 · **Open issues**: 346 · **Contributors**: 72
+- **Stars**: 8,264 · **Forks**: 435 · **Open issues**: 346 · **Contributors**: 74
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 680 · **Open PRs**: 26 · **Closed issues**: 265 · **Open issues**: 81 · **Commits**: 2579
+- **Releases**: 54 · **Merged PRs**: 682 · **Open PRs**: 25 · **Closed issues**: 266 · **Open issues**: 80 · **Commits**: 2584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 2 | 12 | 0 | 1 | 2 |
-| last60d | 2026-10-23 | 0 | 4 | 13 | 1 | 3 | 8 |
-| 90d | 2026-09-23 | 0 | 5 | 13 | 2 | 4 | 9 |
-| last180d | 2026-06-25 | 0 | 6 | 21 | 2 | 6 | 14 |
-| 360d | 2025-12-27 | 3 | 18 | 21 | 8 | 12 | 88 |
-| last720d | 2025-01-01 | 7 | 48 | 24 | 25 | 30 | 284 |
+| 30d | 2026-11-23 | 0 | 4 | 11 | 0 | 1 | 5 |
+| last60d | 2026-10-24 | 0 | 6 | 11 | 1 | 2 | 11 |
+| 90d | 2026-09-24 | 0 | 7 | 12 | 2 | 4 | 12 |
+| last180d | 2026-06-26 | 0 | 8 | 20 | 2 | 6 | 17 |
+| 360d | 2025-12-28 | 3 | 20 | 20 | 9 | 11 | 91 |
+| last720d | 2025-01-02 | 7 | 50 | 23 | 26 | 29 | 288 |
 
 ## Release assets
 
@@ -92,4 +82,4 @@ Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:57:41Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:23:39Z._
