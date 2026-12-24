@@ -24,6 +24,16 @@ Total: **8,259** lines of code across **44** files in the top 5 languages.
 | Toml | 88 | 9 | 5 | 3 |
 | Makefile | 24 | 0 | 4 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 4/15 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/svenstaro/miniserve>
@@ -37,7 +47,7 @@ Total: **8,259** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,264 · **Forks**: 435 · **Open issues**: 346 · **Contributors**: 74
+- **Stars**: 8,265 · **Forks**: 435 · **Open issues**: 346 · **Contributors**: 74
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **8,259** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 4 | 11 | 0 | 1 | 5 |
-| last60d | 2026-10-24 | 0 | 6 | 11 | 1 | 2 | 11 |
-| 90d | 2026-09-24 | 0 | 7 | 12 | 2 | 4 | 12 |
-| last180d | 2026-06-26 | 0 | 8 | 20 | 2 | 6 | 17 |
-| 360d | 2025-12-28 | 3 | 20 | 20 | 9 | 11 | 91 |
-| last720d | 2025-01-02 | 7 | 50 | 23 | 26 | 29 | 288 |
+| 30d | 2026-11-24 | 0 | 4 | 11 | 0 | 1 | 5 |
+| last60d | 2026-10-25 | 0 | 6 | 11 | 1 | 2 | 11 |
+| 90d | 2026-09-25 | 0 | 7 | 12 | 2 | 4 | 12 |
+| last180d | 2026-06-27 | 0 | 8 | 20 | 2 | 5 | 17 |
+| 360d | 2025-12-29 | 3 | 20 | 20 | 9 | 11 | 91 |
+| last720d | 2025-01-03 | 7 | 49 | 23 | 26 | 29 | 288 |
 
 ## Release assets
 
@@ -82,4 +92,4 @@ Install metadata for miniserve lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:23:39Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:23:21Z._
